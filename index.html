@@ -951,6 +951,16 @@
             height: auto;
         }
 
+        .repo-shot.award-certificate {
+            margin-top: 12px;
+        }
+
+        .repo-shot.award-certificate img {
+            background: #20150b;
+            height: auto;
+            object-fit: contain;
+        }
+
         .chocomics-inline-link {
             color: var(--accent-blue);
             text-decoration: underline;
@@ -1484,6 +1494,7 @@
             font-size: 13px;
             font-weight: 600;
             color: var(--text-primary);
+            word-break: keep-all;
         }
 
         .achievement-description {
@@ -1656,12 +1667,12 @@
                 <div class="profile-section">
                     <div class="profile-info">
                         <h1>전종호 (Jongho-Jeon)</h1>
-                        <p class="subtitle">Backend / AI Web Developer</p>
+                        <p class="subtitle">Full Stack / AI Engineer</p>
                     </div>
                 </div>
                 <div class="header-links">
-                    <span class="btn btn-primary btn-static" aria-label="Email jongko54@naver.com">
-                        <span class="pixel-icon pixel-mail" aria-hidden="true"></span> jongko54@naver.com
+                    <span class="btn btn-primary btn-static" aria-label="Email jongko54@gmail.com">
+                        <span class="pixel-icon pixel-mail" aria-hidden="true"></span> jongko54@gmail.com
                     </span>
                     <a href="https://github.com/jongko54" class="btn" target="_blank">
                         <span class="pixel-icon pixel-github" aria-hidden="true"></span> GitHub
@@ -1682,6 +1693,9 @@
             </button>
             <button class="portfolio-tab" id="portfolio-tab-llm" type="button" role="tab" aria-selected="false" data-tab-target="work-repos-panel" data-work-category-target="work-category-llm">
                 LLM <span class="tab-count">2</span>
+            </button>
+            <button class="portfolio-tab" id="portfolio-tab-library" type="button" role="tab" aria-selected="false" data-tab-target="work-repos-panel" data-work-category-target="work-category-library">
+                Library <span class="tab-count">1</span>
             </button>
             <button class="portfolio-tab" id="portfolio-tab-etc" type="button" role="tab" aria-selected="false" data-tab-target="work-repos-panel" data-work-category-target="work-category-etc">
                 etc <span class="tab-count">1</span>
@@ -1706,10 +1720,12 @@
                 <a href="#overview-stack" data-toc-target="overview-stack" data-tab-target="overview-panel">Tech Stack</a>
                 <a href="#overview-highlights" data-toc-target="overview-highlights" data-tab-target="overview-panel">Highlights</a>
                 <a href="#overview-education" data-toc-target="overview-education" data-tab-target="overview-panel">Education</a>
+                <a href="#overview-awards" data-toc-target="overview-awards" data-tab-target="overview-panel">Participation / Awards</a>
                 <p>Public Preview</p>
                 <a href="#work-repos" data-toc-target="work-repos-panel" data-tab-target="work-repos-panel" data-work-category-target="work-category-web-app">WEB/APP</a>
                 <a href="#auto-video" data-toc-target="work-repos-panel" data-tab-target="work-repos-panel" data-work-category-target="work-category-ai-workflow">auto Video</a>
                 <a href="#llm" data-toc-target="work-repos-panel" data-tab-target="work-repos-panel" data-work-category-target="work-category-llm">LLM</a>
+                <a href="#library" data-toc-target="work-repos-panel" data-tab-target="work-repos-panel" data-work-category-target="work-category-library">Library</a>
                 <a href="#etc" data-toc-target="work-repos-panel" data-tab-target="work-repos-panel" data-work-category-target="work-category-etc">etc</a>
                 <a href="#webtoon-panel" data-toc-target="webtoon-panel" data-tab-target="webtoon-panel">Webtoon</a>
             </nav>
@@ -2088,23 +2104,44 @@
                         <div class="experience-dot"></div>
                         <div class="experience-header">
                             <div>
-                                <div class="company-name">xx금융사</div>
+                                <div class="company-name">AI 카드추천 서비스</div>
+                                <span class="position-badge">프리랜서 · AI 추천/비교 서비스 개발</span>
+                            </div>
+                            <div class="period">2026.11 - 현재</div>
+                        </div>
+                        <div class="project-title">CARDPICK · 개인화 카드 추천·비교 서비스 고도화</div>
+                        <p class="experience-description">
+                            소비 패턴, 추가 요청, 전월 인정실적을 바탕으로 카드 후보를 추천하고,
+                            비교함에서 연회비·전월 실적·혜택·할인 한도를 함께 확인할 수 있는 CARDPICK 서비스를 개발하고 있습니다.
+                        </p>
+                        <p class="experience-description">
+                            카드사 공식 상품 URL과 혜택 근거를 연결해 추천 조건과 산정 기준을 확인할 수 있도록 했으며,
+                            근거가 충분하지 않은 혜택은 확정 혜택처럼 보이지 않도록 조건 확인이 필요하다고 표시했습니다.
+                        </p>
+                        <div class="tags">
+                            <span class="tag">PHP</span>
+                            <span class="tag">JavaScript</span>
+                            <span class="tag">AI Recommendation</span>
+                            <span class="tag">Card Comparison</span>
+                            <span class="tag">Benefit Rules</span>
+                            <span class="tag">Issuer Sources</span>
+                        </div>
+                    </div>
+
+                    <div class="experience-card">
+                        <div class="experience-dot"></div>
+                        <div class="experience-header">
+                            <div>
+                                <div class="company-name">xx카드</div>
                                 <span class="position-badge">프리랜서 · 백엔드/인프라 개발</span>
                             </div>
-                            <div class="period">2026.08 - 현재</div>
+                            <div class="period">2026.08 - 2026.10</div>
                         </div>
                         <div class="project-title">서비스 개발 · 외부기관 연동 · AWS/Kubernetes 인프라 구축</div>
                         <p class="experience-description">
                             Claude AI를 활용해 Java, NestJS, TypeScript, PostgreSQL 기반 스테이블코인 서비스를 개발하며,
                             애플리케이션 개발과 AWS 인프라 구축을 단독으로 담당하고 있습니다.
                             사내망 Kubernetes 환경에 서비스를 배포하고, Rancher를 활용해 Kubernetes 인프라를 관리합니다.
-                        </p>
-                        <p class="experience-description">
-                            GitHub Actions 기반 CI/CD 파이프라인을 구축하여 컨테이너 이미지 빌드와 Trivy 취약점 검사를 연계했습니다.
-                            AWS 환경에서는 이미지를 ECR에 푸시한 뒤 EC2에 배포하고,
-                            내부망 환경에서는 Harbor에 이미지를 푸시하여 사내 Kubernetes 배포에 활용하는 방식으로 구성했습니다.
-                            IAM 사용자·역할 및 접근 권한 정책을 구성하고,
-                            CloudWatch 모니터링·로그와 CloudTrail 감사 로그 관련 정책 및 운영 환경을 마련했습니다.
                         </p>
                         <p class="experience-description">
                             외부기관과의 연동을 사전에 개발·검증할 수 있도록 Mock 서버를 구축하고,
@@ -2119,15 +2156,6 @@
                             <span class="tag">PostgreSQL</span>
                             <span class="tag">Claude AI</span>
                             <span class="tag">AWS</span>
-                            <span class="tag">GitHub Actions</span>
-                            <span class="tag">CI/CD</span>
-                            <span class="tag">Trivy</span>
-                            <span class="tag">ECR</span>
-                            <span class="tag">EC2</span>
-                            <span class="tag">Harbor</span>
-                            <span class="tag">IAM</span>
-                            <span class="tag">CloudWatch</span>
-                            <span class="tag">CloudTrail</span>
                             <span class="tag">Kubernetes</span>
                             <span class="tag">Rancher</span>
                             <span class="tag">Mock API</span>
@@ -2473,10 +2501,44 @@
                 <div class="sidebar-section" id="overview-education">
                     <h3><span class="pixel-icon pixel-education" aria-hidden="true"></span>Education</h3>
                     <div style="margin-bottom: 12px;">
-                        <div style="font-size: 13px; font-weight: 600; margin-bottom: 4px;">단국대학교(천안)</div>
-                        <div style="font-size: 12px; color: var(--text-secondary);">중동학과 (복수: 경영학과)</div>
-                        <div style="font-size: 11px; color: var(--text-secondary); margin-top: 2px;">2015 - 2019</div>
+                        <div style="font-size: 13px; font-weight: 600; margin-bottom: 4px;">단국대학교 대학원</div>
+                        <div style="font-size: 12px; color: var(--text-secondary);">인공지능공학과</div>
+                        <div style="font-size: 11px; color: var(--text-secondary); margin-top: 2px;">2026 ~ 재학 중</div>
                     </div>
+                </div>
+
+                <!-- Participation & Awards -->
+                <div class="sidebar-section" id="overview-awards">
+                    <h3><span class="pixel-icon pixel-rocket" aria-hidden="true"></span>Participation / Awards</h3>
+
+                    <div class="achievement">
+                        <div class="achievement-icon pixel-ai" aria-hidden="true"></div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">Anthropic × 서울시 × Bloom 해커톤</div>
+                            <div class="achievement-description">참여</div>
+                        </div>
+                    </div>
+
+                    <div class="achievement">
+                        <div class="achievement-icon pixel-performance" aria-hidden="true"></div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">부산AI 경진대회</div>
+                            <div class="achievement-description">장려상</div>
+                        </div>
+                    </div>
+
+                    <div class="achievement">
+                        <div class="achievement-icon pixel-rocket" aria-hidden="true"></div>
+                        <div class="achievement-info">
+                            <div class="achievement-title">AX 인재전쟁 Online · PwC 과제</div>
+                            <div class="achievement-description">참여</div>
+                        </div>
+                    </div>
+
+                    <figure class="repo-shot award-certificate">
+                        <img src="assets/awards/ax-talent-war-pwc-top-1.png" alt="AX 인재전쟁 Online PwC 과제 TOP 1% 인증서" loading="lazy">
+                        <figcaption>AX 인재전쟁 Online · PwC 과제 TOP 1% 인증</figcaption>
+                    </figure>
                 </div>
             </aside>
         </div>
@@ -2486,7 +2548,7 @@
             <div class="work-hero">
                 <div>
                     <h2>Work Repos</h2>
-                    <p>workspace 프로젝트를 WEB/APP, auto Video, LLM, etc 기준으로 정리한 작업 보드입니다.</p>
+                    <p>workspace 프로젝트를 WEB/APP, auto Video, LLM, Library, etc 기준으로 정리한 작업 보드입니다.</p>
                 </div>
                 <div class="work-count">29 frames</div>
             </div>
@@ -2823,6 +2885,42 @@
                         </div>
                     </article>
 
+                    </div>
+                </div>
+
+                <div class="work-category-panel" id="work-category-library" role="tabpanel" aria-labelledby="portfolio-tab-library" hidden>
+                    <div class="work-board-grid">
+
+                    <article class="work-project is-wide">
+                        <div class="work-project-header">
+                            <div class="work-project-name">
+                                <a href="https://github.com/jongko54/webEmbedding" target="_blank" rel="noreferrer" style="color: inherit; text-decoration: none;">webEmbedding · source-first clone engine</a>
+                            </div>
+                            <div class="work-project-meta">npm package · Skill · MCP · MIT</div>
+                        </div>
+                        <div class="work-project-description">
+                            <p>URL 기반 웹 재구성을 위한 라이브러리입니다. Playwright로 페이지의 DOM, 런타임 HTML, 스타일, 에셋, 네트워크 흔적을 수집하고, 직접 재사용할 수 없는 경우에만 범위를 제한한 재구성 경로를 선택합니다.</p>
+                            <p>CLI, Skill, MCP 서버 형태로 제공하며, 결과물은 화면·DOM·계산된 스타일·상호작용·반응형 브레이크포인트 기준으로 다시 검증할 수 있도록 구성했습니다.</p>
+                        </div>
+                        <div class="work-stack-list">
+                            <div class="work-stack-item">
+                                <div class="work-stack-label">Package</div>
+                                <div class="work-stack-value">web-embedding@0.3.10 · Node.js 18+</div>
+                            </div>
+                            <div class="work-stack-item">
+                                <div class="work-stack-label">Capture</div>
+                                <div class="work-stack-value">Playwright · DOM · CSS · assets · HAR evidence</div>
+                            </div>
+                            <div class="work-stack-item">
+                                <div class="work-stack-label">Interfaces</div>
+                                <div class="work-stack-value">CLI · Skill · MCP server</div>
+                            </div>
+                            <div class="work-stack-item">
+                                <div class="work-stack-label">Verification</div>
+                                <div class="work-stack-value">Visual · DOM · style · interaction · responsive checks</div>
+                            </div>
+                        </div>
+                    </article>
                     </div>
                 </div>
 
@@ -3200,6 +3298,7 @@
                     'work-category-web-app': '#work-repos',
                     'work-category-ai-workflow': '#auto-video',
                     'work-category-llm': '#llm',
+                    'work-category-library': '#library',
                     'work-category-etc': '#etc',
                 };
                 history.replaceState(null, '', activeWorkCategory ? hashByWorkCategory[activeWorkCategory] : (hashByPanel[targetId] || location.pathname));
@@ -3239,6 +3338,7 @@
             'auto-video': 'work-category-ai-workflow',
             'ai-workflow': 'work-category-ai-workflow',
             'llm': 'work-category-llm',
+            'library': 'work-category-library',
             'etc': 'work-category-etc',
         };
 
